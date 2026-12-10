@@ -3,7 +3,7 @@
  "package": "scenedetect",
  "version": "1.0.0",
  "title": "مكتبة scenedetect للغة APL",
- "description": "مكتبة scenedetect للغة APL. كلمات عربية للغة APL تلف حزمة scenedetect.",
+ "description": "كشف مشاهد الفيديو وقطعها بأسماء عربية: الإحصاءات والأدوات.",
  "entry": "scenedetect_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
